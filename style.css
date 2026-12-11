@@ -191,3 +191,41 @@ main { flex: 1; animation: rise 0.6s ease both; }
 }
 
 .links a { margin-right: 18px; }
+
+/* ---------- Alternating rows (Work page) ---------- */
+.row.alt, .row.flip { grid-template-columns: 1fr 1fr; }
+.row.flip .cell.text { order: 2; border-right: none; border-left: var(--line); }
+.row.flip .cell.media { order: 1; }
+
+.row.intro { grid-template-columns: 1fr; }
+.row.intro .cell.text { border-right: none; font-size: 26px; max-width: 900px; }
+
+.num { font-size: 15px; margin-bottom: 6px !important; }
+.work-title { font-size: 36px; line-height: 1.1; }
+.work-title a { text-decoration: none; }
+.work-title a:hover { background: none; text-decoration: underline; }
+
+/* live sketch preview */
+.preview {
+  display: block;
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border: var(--line);
+  background: #f4f2ec;
+  overflow: hidden;
+}
+.preview iframe {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  border: 0;
+  pointer-events: none;   /* the whole box acts as a link */
+}
+.preview:hover { background: #f4f2ec; outline: 4px solid var(--icon); }
+
+@media (max-width: 760px) {
+  .row.alt, .row.flip { grid-template-columns: 1fr; }
+  .row.flip .cell.text { order: 1; border-left: none; border-bottom: var(--line); }
+  .row.flip .cell.media { order: 2; }
+  .row.intro .cell.text { font-size: 21px; border-bottom: none; }
+  .work-title { font-size: 28px; }
+}
