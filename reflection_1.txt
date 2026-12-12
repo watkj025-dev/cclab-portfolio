@@ -1,0 +1,53 @@
+# Description of the data portrait
+I tracked my learning of Garifuna, a language from my heritage that I never learned growing up. I also compared it to the languages I already speak, English and Spanish. Garifuna felt strange to my brain at first, but I noticed that English and Spanish felt sharper and less expressive, while Garifuna made me feel like I was moving my entire face. It was joyful, and that is what I wanted to capture.
+
+Over 7 days I practiced Garifuna words and kept track of the words I was learning. I gathered words from a dictionary my mom gave me and from an online Garifuna dictionary, screenshotted them and uploaded them to an LLM to pull out the information and create the variables. The list started at about 147 words, so I narrowed it to essential ones like mother, father and water. I've always been interested in phonics because my mom taught it to me when I was younger, so exploring how the mouth moves with each sound felt natural. I also hoped it would show why English can be hard for people to learn. While coding, I found it harder to create natural movement for English than for Garifuna, because Garifuna's sounds are more rounded.
+
+# How to read the portrait
+A large mouth says each word three times: in Garifuna, then English, then Spanish. The language being spoken is named at the top of the screen.
+
+The big word lights up letter by letter as it is spoken. White letters have already been said, the coral letter is being said right now, and faded letters are still to come. The pronunciation guide underneath glows coral on the syllable being said. A syllable in capital letters is stressed, so the mouth opens wider and holds it longer.
+
+During Garifuna, the English meaning appears at the bottom. During English and Spanish, the Garifuna word stays at the bottom so you can compare.
+
+The face stays the same, a mix of Garifuna gold and Spanish red, while the lips change color with the language: red for Garifuna, berry for English and brown burgundy for Spanish.
+
+# Controls
+Click: replay the word
+Left and right arrows: move between words
+1, 2 or 3: hear only Garifuna, English or Spanish
+0: hear all three languages
+Space: turn autoplay on or off
+Up and down arrows: speed up or slow down the mouth
+R: open or close this reflection
+
+# Design process
+1. Collected about 147 words from my mom's Garifuna dictionary and an online Garifuna dictionary.
+2. Narrowed the list to 51 essential words: family, nature, food, feelings, numbers and greetings.
+3. Wrote a pronunciation guide for each word in Garifuna, English and Spanish, split into syllables.
+4. Built a system that gives every sound its own mouth shape using six measurements, such as how open the jaw is and how round the lips are.
+5. Chopped each pronunciation guide into small sounds so the mouth moves smoothly from one shape to the next.
+6. My first version grouped words by category.
+7. Changed direction to compare the three languages side by side, because that was closer to what I felt while learning.
+8. Refined the look with a constant warm face, language-colored lips, a bold modern font and natural-looking English pronunciation guides.
+
+My process sketches and screenshots of earlier versions are included with this project.
+
+# Reflection
+Tracking my learning showed me how physical language is. I had never noticed how differently my face moves in each language until I tried to translate that movement into code. It also reminded me that I'm learning Garifuna to be closer to my grandparents, and the joy I felt speaking it was a kind of belonging I hadn't expected.
+
+Visualizing the data let me see something usually invisible: how sound shapes the face across three languages. It also showed why English can be hard, since its spelling doesn't match its sounds.
+
+What I lost is nuance. The mouth is a simplified model that can't capture rhythm, emotion or the warmth of hearing a grandparent say the word, and my pronunciation guides are approximations I still need to check with my grandparents.
+
+# The words I tracked
+All 51 words, listed in the same order in each language, so the first Garifuna word matches the first English word and the first Spanish word.
+
+# Garifuna
+Nuguchu, Nuguchi, Naguthu, Naruguti, Iduheñu, Híñaru, Luma, Lúmara, Echuni, Dügü, Eidugü, Eidagü, Búi, Fúgu, Dumada, Lúru, Weyu, Búngiu, Múru, Arabu, Dabiyara, Huya, Júru, Fúru, Fúwa, Ísla, éigini, Ámürü, Hari, Pán, Durmí, Ereba, Hudutu, Buiti, Féli, Dumari, Inebeséi, Dólor, Frío, Kálido, Ása, Ígari, Jugá, Ganá, Aban, Biama, Ürüwa, Gádürü, Sédü, Garínagu, Buiti binafi.
+
+# English
+Mother/Mom, Father, Grandmother/Grandma, Grandfather/Grandpa, Family, Woman, Person, People, Tradition, Water, River, Ocean, Fire, Smoke, Moon, Star, Day/Sun, Night, Earth, Mountain, Forest, Rain, Wind, Flower, Leaf, Island, Food, Drink, Rice, Bread, Sleep, Cassava bread, Fish & plantain soup, Good, Happy, Sweet, Respect, Pain, Cold, Warm, Dance, Song, Play, Win, One, Two, Three, Four, Five, Garifuna people, Good morning.
+
+# Spanish
+Madre, Padre, Abuela, Abuelo, Familia, Mujer, Persona, Gente, Tradición, Agua, Río, Océano, Fuego, Humo, Luna, Estrella, Día, Noche, Tierra, Montaña, Bosque, Lluvia, Viento, Flor, Hoja, Isla, Comida, Bebida, Arroz, Pan, Dormir, Pan de yuca, Sopa de pescado, Bueno, Feliz, Dulce, Respeto, Dolor, Frío, Cálido, Baile, Canción, Jugar, Ganar, Uno, Dos, Tres, Cuatro, Cinco, Pueblo garífuna, Buenos días.
