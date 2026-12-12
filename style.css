@@ -1,22 +1,14 @@
-/* ============================================
-   CC Lab Portfolio — Jaanay Watkis
-   Layout after "A Thousand Cuts" (softmachinery.xyz)
-   ============================================ */
-
-/* ---------- Colors + fonts (change these to recolor the whole site) ---------- */
 :root {
-  /* lilac palette */
-  --header: #ede7ff;      /* pale lilac header bar */
-  --icon: #9c86ee;        /* deep lilac round logo */
-  --page: #b8a9f2;        /* lilac background */
-  --ink: #111111;         /* text + grid lines */
+  --header: #ede7ff;
+  --icon: #9c86ee;
+  --page: #b8a9f2;
+  --ink: #111111;
   --line: 2px solid var(--ink);
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
 
-/* ---------- Background + base text ---------- */
 html, body { margin: 0; }
 body {
   min-height: 100vh;
@@ -29,7 +21,6 @@ body {
   line-height: 1.3;
 }
 
-/* ---------- Header bar ---------- */
 .top {
   position: sticky;
   top: 0;
@@ -74,7 +65,6 @@ body {
 .menu a:hover,
 .menu a.active { text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- Grid layout: text left, media right ---------- */
 .row {
   display: grid;
   grid-template-columns: 39.5% 1fr;
@@ -87,23 +77,19 @@ body {
 .cell p { margin: 0 0 18px; }
 .cell p:last-child { margin-bottom: 0; }
 
-/* small rows (prev / next) */
 .row.short .cell { padding-top: 14px; padding-bottom: 14px; }
 
-/* ---------- Text formatting ---------- */
 .meta { font-size: 15px; }
 .body { max-width: 34em; }
 .pager { font-size: 18px; }
 .pager.right { text-align: right; }
 
-/* ---------- Links ---------- */
 a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 a:hover { background: var(--header); }
 .logo:hover { background: var(--icon); }
 .thumb:hover { background: rgba(17,17,17,0.18); }
 .logo { border: var(--line); }
 
-/* ---------- Lists ---------- */
 .index, .big-list, .plain { list-style: none; margin: 0; padding: 0; }
 .index li { border-bottom: 1px solid rgba(17,17,17,0.35); }
 .index li:last-child { border-bottom: none; }
@@ -118,7 +104,6 @@ a:hover { background: var(--header); }
 .index .n { display: inline-block; width: 54px; font-size: 15px; vertical-align: middle; }
 .big-list li { font-size: 30px; line-height: 1.35; }
 
-/* ---------- Images + media ---------- */
 .photo { display: block; width: 100%; height: auto; }
 .portrait { max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; }
 
@@ -157,14 +142,12 @@ a:hover { background: var(--header); }
 }
 .placeholder { color: #9a9a9a; }
 
-/* ---------- Animation ---------- */
 main { flex: 1; animation: rise 0.6s ease both; }
 @keyframes rise {
   from { opacity: 0; transform: translateY(10px); }
   to   { opacity: 1; transform: none; }
 }
 
-/* ---------- Footer ---------- */
 .bottom {
   display: flex;
   justify-content: space-between;
@@ -174,7 +157,6 @@ main { flex: 1; animation: rise 0.6s ease both; }
   font-size: 14px;
 }
 
-/* ---------- Phones + small screens ---------- */
 @media (max-width: 760px) {
   body { font-size: 19px; }
   .top { flex-wrap: wrap; }
@@ -192,7 +174,6 @@ main { flex: 1; animation: rise 0.6s ease both; }
 
 .links a { margin-right: 18px; }
 
-/* ---------- Alternating rows (Work page) ---------- */
 .row.alt, .row.flip { grid-template-columns: 1fr 1fr; }
 .row.flip .cell.text { order: 2; border-right: none; border-left: var(--line); }
 .row.flip .cell.media { order: 1; }
@@ -205,7 +186,6 @@ main { flex: 1; animation: rise 0.6s ease both; }
 .work-title a { text-decoration: none; }
 .work-title a:hover { background: none; text-decoration: underline; }
 
-/* live sketch preview */
 .preview {
   display: block;
   position: relative;
@@ -218,7 +198,7 @@ main { flex: 1; animation: rise 0.6s ease both; }
   position: absolute; inset: 0;
   width: 100%; height: 100%;
   border: 0;
-  pointer-events: none;   /* the whole box acts as a link */
+  pointer-events: none;
 }
 .preview:hover { background: #f4f2ec; outline: 4px solid var(--icon); }
 

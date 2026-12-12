@@ -1,5 +1,3 @@
-// Moves the p5 canvas into the <div id="sketch"> box on each project page,
-// so you can paste your OpenProcessing code without changing createCanvas().
 (function () {
   function moveCanvas() {
     const holder = document.getElementById("sketch");
